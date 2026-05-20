@@ -195,25 +195,23 @@ nav ul li a:hover, .active {
 .timeline-item h3 { font-size: 1.1rem; margin: 5px 0; }
 .timeline-item ul { margin-left: 20px; font-size: 0.9rem; }
 
-/* EL BOTÓN DE DESCARGA (Fijo a la derecha abajo) */
 .cv-footer {
     position: absolute;
     bottom: 30px;
-    right: 80px;
+    right: 50px;
     z-index: 100;
 }
 
 .btn-download {
     display: inline-block;
-    padding: 15px 30px;
+    padding: 12px 25px;
     background-color: #ffffff;
     color: #000;
     text-decoration: none;
     font-weight: bold;
-    text-transform: uppercase;
-    font-size: 0.85rem;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
-    transition: 0.3s;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
 }
 
 .btn-download:hover {
